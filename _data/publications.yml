@@ -1,4 +1,4 @@
-generated_at_utc: '2026-11-28T16:54:14Z'
+generated_at_utc: '2026-11-29T16:56:55Z'
 source: NASA ADS API + Crossref
 orcid: 0000-0003-0564-8167
 query_authors:
@@ -910,7 +910,7 @@ coauthored:
     pages: '5104'
     doi: 10.1093/mnras/sty894
     url: https://doi.org/10.1093/mnras/sty894
-    citation_count: 98
+    citation_count: 100
     author_position: 5
     publication_type: journal
     is_open_access: true

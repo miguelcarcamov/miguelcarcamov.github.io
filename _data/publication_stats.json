@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T16:54:14Z",
+  "generated_at_utc": "2026-11-29T16:56:55Z",
   "source": "NASA ADS API",
   "volume": {
     "total_publications": 23,
@@ -15,14 +15,14 @@
     "open_access_share_percent": 82.61
   },
   "citations": {
-    "total_citations": 451,
-    "average_citations_per_paper": 19.61,
+    "total_citations": 453,
+    "average_citations_per_paper": 19.7,
     "median_citations_per_paper": 9.0,
     "h_index": 11,
     "h_index_h_paper_citations": 17,
     "h_index_next_paper_citations": 9,
     "citations_sorted_desc": [
-      98,
+      100,
       54,
       50,
       44,
@@ -90,7 +90,7 @@
     "citations_per_year": [
       0,
       50,
-      131,
+      133,
       39,
       17,
       59,
@@ -103,15 +103,15 @@
     "cumulative_citations": [
       0,
       50,
-      181,
-      220,
-      237,
-      296,
-      383,
-      425,
-      425,
-      444,
-      451
+      183,
+      222,
+      239,
+      298,
+      385,
+      427,
+      427,
+      446,
+      453
     ]
   },
   "histogram": {
@@ -160,11 +160,11 @@
         "papers_together": 5
       },
       {
-        "name": "Hales, Antonio",
+        "name": "Zurlo, Alice",
         "papers_together": 5
       },
       {
-        "name": "Zurlo, Alice",
+        "name": "Hales, Antonio",
         "papers_together": 5
       },
       {
@@ -325,12 +325,12 @@
         "share_percent": 4.76
       },
       {
-        "country": "Australia",
+        "country": "Netherlands",
         "papers": 1,
         "share_percent": 4.76
       },
       {
-        "country": "Netherlands",
+        "country": "Australia",
         "papers": 1,
         "share_percent": 4.76
       },
@@ -407,12 +407,12 @@
         "share_percent": 4.76
       },
       {
-        "country": "Australia",
+        "country": "Netherlands",
         "papers": 1,
         "share_percent": 4.76
       },
       {
-        "country": "Netherlands",
+        "country": "Australia",
         "papers": 1,
         "share_percent": 4.76
       },
@@ -432,10 +432,10 @@
     "lead_papers": 8,
     "supporting_papers": 15,
     "lead_citations": 114,
-    "lead_citation_share_percent": 25.28,
+    "lead_citation_share_percent": 25.17,
     "lead_citations_per_paper": 14.25,
-    "supporting_citations_per_paper": 22.47,
-    "leadership_impact_ratio": 0.634,
+    "supporting_citations_per_paper": 22.6,
+    "leadership_impact_ratio": 0.631,
     "window_years": 5,
     "window_start_year": 2022,
     "window_end_year": 2026,
@@ -503,19 +503,19 @@
     "recent_papers": 15,
     "recent_citations": 155,
     "recent_paper_share_percent": 65.22,
-    "recent_citation_share_percent": 34.37,
-    "momentum_score": 49.8
+    "recent_citation_share_percent": 34.22,
+    "momentum_score": 49.72
   },
   "impact_concentration": {
-    "top3_citation_share_percent": 44.79,
-    "top5_citation_share_percent": 63.19
+    "top3_citation_share_percent": 45.03,
+    "top5_citation_share_percent": 63.36
   },
   "top_cited": [
     {
       "title": "An inner warp in the DoAr 44 T Tauri transition disc",
       "year": 2018,
       "publication": "Monthly Notices of the Royal Astronomical Society",
-      "citation_count": 98,
+      "citation_count": 100,
       "url": "https://doi.org/10.1093/mnras/sty894",
       "doi": "10.1093/mnras/sty894"
     },
