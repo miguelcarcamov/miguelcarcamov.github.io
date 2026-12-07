@@ -1,6 +1,20 @@
-fetched_at_utc: '2026-12-06T17:10:48Z'
+fetched_at_utc: '2026-12-07T21:54:48Z'
 projects:
   pyralysis:
+  - name: Pyralysis 4.0.0rc3 Ckapin
+    tag: v4.0.0rc3
+    published_at: '2026-12-07T21:12:28.473Z'
+    url: https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0rc3
+    description: 'Release candidate 3 of Pyralysis 4.0.0, named **Ckapin**: the Sun
+      in Kunza, the language of the Likan Antai (Atacameño) people. It supersedes
+      [v4.0.0rc2](https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0rc2).
+
+
+      This is a pre-release, published so that the checks that need a larger machine
+      run before 4.0.0 becomes the default install.
+
+
+      - **Package:** `pip install --pre pyralysis` or `pip install'
   - name: Pyralysis 4.0.0rc2 Ckapin
     tag: v4.0.0rc2
     published_at: '2026-11-26T17:10:55.400Z'
@@ -47,16 +61,6 @@ projects:
       off (#427). The
 
       command-line scrip'
-  - name: v3.3.0 - simulations match CASA, primary beams at CASA's radius
-    tag: v3.3.0
-    published_at: '2026-10-28T21:38:04.346Z'
-    url: https://gitlab.com/clirai/pyralysis/-/releases/v3.3.0
-    description: 'Minor release. Simulated Measurement Sets match CASA: ITRF antenna
-      positions with the right Up sign, TIME stamps at the sidereal rate, UVW in the
-      J2000 frame of the phase centre (within about 2e-6 of CASA 6.7), the configuration''s
-      `TELESCOPE_NAME` and CASA''s observatory positions (#385-#391). Polynomial primary
-      beams are evaluated at CASA''s radius, and the VLA gets CASA''s blocked Airy
-      beam (#398).'
   csromer: []
   gpuvmem:
   - name: v7.0.0

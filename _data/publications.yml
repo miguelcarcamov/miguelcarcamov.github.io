@@ -1,4 +1,4 @@
-generated_at_utc: '2026-12-06T17:10:48Z'
+generated_at_utc: '2026-12-07T21:54:47Z'
 source: NASA ADS API + Crossref
 orcid: 0000-0003-0564-8167
 query_authors:
@@ -552,7 +552,7 @@ coauthored:
     pages: '5790'
     doi: 10.1093/mnras/stac1285
     url: https://doi.org/10.1093/mnras/stac1285
-    citation_count: 44
+    citation_count: 45
     author_position: 2
     publication_type: journal
     is_open_access: true
