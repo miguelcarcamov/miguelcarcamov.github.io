@@ -1,6 +1,20 @@
-fetched_at_utc: '2026-12-08T20:28:48Z'
+fetched_at_utc: '2026-12-09T23:27:47Z'
 projects:
   pyralysis:
+  - name: Pyralysis 4.0.0rc4 Ckapin
+    tag: v4.0.0rc4
+    published_at: '2026-12-09T18:48:45.940Z'
+    url: https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0rc4
+    description: 'Release candidate 4 of Pyralysis 4.0.0, named **Ckapin**: the Sun
+      in Kunza, the language of the Likan Antai (Atacameño) people. It supersedes
+      [v4.0.0rc3](https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0rc3).
+
+
+      This is a pre-release, published so that the checks that need a larger machine
+      run before 4.0.0 becomes the default install.
+
+
+      - **Package:** `pip install --pre pyralysis` or `pip install'
   - name: Pyralysis 4.0.0rc3 Ckapin
     tag: v4.0.0rc3
     published_at: '2026-12-07T21:12:28.473Z'
@@ -44,23 +58,6 @@ projects:
 
 
       - **Package:** `pip inst'
-  - name: v3.4.0 - FISTA accelerates, consistent ROW gradient, deprecated APIs removed
-    tag: v3.4.0
-    published_at: '2026-11-10T03:59:47.563Z'
-    url: https://gitlab.com/clirai/pyralysis/-/releases/v3.4.0
-    description: 'Minor release. The optimizers are right where it mattered most:
-      FISTA and MFISTA accelerate again
-
-      (they ran as ISTA, #400) on a current gradient (#401) and take only proximal
-      line searches (#179);
-
-      the ROW gradient follows the intensity model (#423); the regularizers keep the
-      parameter''s
-
-      precision (#431); the restoring beam''s position angle is no longer 90 degrees
-      off (#427). The
-
-      command-line scrip'
   csromer: []
   gpuvmem:
   - name: v7.0.0
