@@ -1,6 +1,25 @@
-fetched_at_utc: '2026-12-09T23:27:47Z'
+fetched_at_utc: '2026-12-11T01:34:23Z'
 projects:
   pyralysis:
+  - name: Pyralysis 4.0.0 Ckapin
+    tag: v4.0.0
+    published_at: '2026-12-10T10:53:58.241Z'
+    url: https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0
+    description: '
+
+      Major release, *Ckapin* (the Sun in Kunza). Gridding and degridding run on a
+      NUFFT core
+
+      (`pyralysis.nufft`) in the DirtyMapper, the MeasurementOperator and UV_GRID:
+      per-tap polynomial
+
+      kernels replace the oversampled kernel table, and `MeasurementOperator(stencil=...)`
+      chooses how the
+
+      Fourier grid is read (#220, #472, #482). On CPU an optimizer iteration is 3.6x
+      to 57x faster than
+
+      in 3.4.0, and at'
   - name: Pyralysis 4.0.0rc4 Ckapin
     tag: v4.0.0rc4
     published_at: '2026-12-09T18:48:45.940Z'
@@ -43,21 +62,6 @@ projects:
 
 
       - **Package:** `pip install --pre pyralysis` or `pip install'
-  - name: Pyralysis 4.0.0rc1 Ckapin
-    tag: v4.0.0rc1
-    published_at: '2026-11-24T20:55:36.115Z'
-    url: https://gitlab.com/clirai/pyralysis/-/releases/v4.0.0rc1
-    description: 'Release candidate 1 of Pyralysis 4.0.0, named **Ckapin**: the Sun
-      in Kunza, the language of the Likan Antai (Atacameño) people. The next major
-      release is named Choike (Mapudungun, the rhea). Sources are in the table of
-      `docs/source/versioning.rst`.
-
-
-      This is a pre-release, published so that the checks that need a larger machine
-      run before 4.0.0 becomes the default install.
-
-
-      - **Package:** `pip inst'
   csromer: []
   gpuvmem:
   - name: v7.0.0
@@ -93,8 +97,8 @@ projects:
 pypi:
   pyralysis:
     package: pyralysis
-    version: 3.4.0
-    url: https://pypi.org/project/pyralysis/3.4.0/
+    version: 4.0.0
+    url: https://pypi.org/project/pyralysis/4.0.0/
     project_url: https://pypi.org/project/pyralysis/
-    published_at: '2026-11-10T02:29:05.358334Z'
-    install: pip install pyralysis==3.4.0
+    published_at: '2026-12-10T11:57:38.060387Z'
+    install: pip install pyralysis==4.0.0
