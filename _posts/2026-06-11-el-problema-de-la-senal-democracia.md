@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "El problema de la señal: democracia, ruido y Chile como laboratorio"
+title: "El problema de la señal."
 date: 2026-06-11
 author: "Miguel Cárcamo"
 category: "Writing"
