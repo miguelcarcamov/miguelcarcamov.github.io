@@ -1,23 +1,23 @@
 {
-  "generated_at_utc": "2026-12-16T03:44:48Z",
+  "generated_at_utc": "2026-12-16T18:57:13Z",
   "source": "NASA ADS API",
   "volume": {
-    "total_publications": 23,
-    "journal_publications": 19,
+    "total_publications": 24,
+    "journal_publications": 20,
     "conference_publications": 4,
     "first_author_publications": 5,
     "lead_author_publications": 8,
-    "unique_coauthors": 109,
-    "first_author_share_percent": 21.74,
-    "lead_author_share_percent": 34.78,
-    "coauthored_share_percent": 78.26,
-    "open_access_publications": 19,
-    "open_access_share_percent": 82.61
+    "unique_coauthors": 112,
+    "first_author_share_percent": 20.83,
+    "lead_author_share_percent": 33.33,
+    "coauthored_share_percent": 79.17,
+    "open_access_publications": 20,
+    "open_access_share_percent": 83.33
   },
   "citations": {
-    "total_citations": 452,
-    "average_citations_per_paper": 19.65,
-    "median_citations_per_paper": 9.0,
+    "total_citations": 453,
+    "average_citations_per_paper": 18.88,
+    "median_citations_per_paper": 8.5,
     "h_index": 11,
     "h_index_h_paper_citations": 17,
     "h_index_next_paper_citations": 9,
@@ -25,7 +25,7 @@
       98,
       54,
       50,
-      45,
+      46,
       39,
       33,
       26,
@@ -44,6 +44,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "i10_index": 11,
@@ -55,10 +56,10 @@
     "window_years": 5,
     "window_start_year": 2022,
     "window_end_year": 2026,
-    "papers_in_window": 15,
-    "citations_in_window": 156,
-    "effective_paper_age_years": 38,
-    "citations_per_effective_year": 4.1053
+    "papers_in_window": 16,
+    "citations_in_window": 157,
+    "effective_paper_age_years": 39,
+    "citations_per_effective_year": 4.0256
   },
   "yearly": {
     "years": [
@@ -85,7 +86,7 @@
       5,
       1,
       1,
-      4
+      5
     ],
     "citations_per_year": [
       0,
@@ -94,7 +95,7 @@
       39,
       17,
       59,
-      88,
+      89,
       42,
       0,
       19,
@@ -107,15 +108,15 @@
       220,
       237,
       296,
-      384,
-      426,
-      426,
-      445,
-      452
+      385,
+      427,
+      427,
+      446,
+      453
     ]
   },
   "histogram": {
-    "0": 5,
+    "0": 6,
     "1-4": 3,
     "5-9": 4,
     "10-19": 4,
@@ -125,7 +126,7 @@
   "author_position_distribution": {
     "1": 5,
     "2": 3,
-    "3": 4,
+    "3": 5,
     "4": 4,
     "5": 4,
     "6": 1,
@@ -133,19 +134,19 @@
     "unknown": 0
   },
   "collaboration": {
-    "unique_collaborators": 109,
-    "total_collaboration_links": 200,
-    "avg_coauthors_per_paper": 8.7,
-    "repeat_collaborators": 37,
-    "repeat_collaborator_share_percent": 33.94,
+    "unique_collaborators": 112,
+    "total_collaboration_links": 206,
+    "avg_coauthors_per_paper": 8.58,
+    "repeat_collaborators": 39,
+    "repeat_collaborator_share_percent": 34.82,
     "top_collaborators": [
       {
         "name": "Casassus, Simon",
         "papers_together": 16
       },
       {
-        "name": "Perez, Sebastian",
-        "papers_together": 9
+        "name": "Pérez, Sebastian",
+        "papers_together": 10
       },
       {
         "name": "Cieza, Lucas A.",
@@ -160,11 +161,11 @@
         "papers_together": 5
       },
       {
-        "name": "Hales, Antonio",
+        "name": "Zurlo, Alice",
         "papers_together": 5
       },
       {
-        "name": "Zurlo, Alice",
+        "name": "Hales, Antonio",
         "papers_together": 5
       },
       {
@@ -213,7 +214,7 @@
         13,
         1,
         6,
-        17
+        20
       ],
       "returning_collaborators": [
         0,
@@ -226,7 +227,7 @@
         17,
         2,
         3,
-        13
+        16
       ]
     }
   },
@@ -325,12 +326,12 @@
         "share_percent": 4.76
       },
       {
-        "country": "Netherlands",
+        "country": "Australia",
         "papers": 1,
         "share_percent": 4.76
       },
       {
-        "country": "Australia",
+        "country": "Netherlands",
         "papers": 1,
         "share_percent": 4.76
       },
@@ -407,12 +408,12 @@
         "share_percent": 4.76
       },
       {
-        "country": "Netherlands",
+        "country": "Australia",
         "papers": 1,
         "share_percent": 4.76
       },
       {
-        "country": "Australia",
+        "country": "Netherlands",
         "papers": 1,
         "share_percent": 4.76
       },
@@ -430,12 +431,12 @@
   },
   "leadership": {
     "lead_papers": 8,
-    "supporting_papers": 15,
-    "lead_citations": 115,
-    "lead_citation_share_percent": 25.44,
-    "lead_citations_per_paper": 14.38,
-    "supporting_citations_per_paper": 22.47,
-    "leadership_impact_ratio": 0.64,
+    "supporting_papers": 16,
+    "lead_citations": 116,
+    "lead_citation_share_percent": 25.61,
+    "lead_citations_per_paper": 14.5,
+    "supporting_citations_per_paper": 21.06,
+    "leadership_impact_ratio": 0.689,
     "window_years": 5,
     "window_start_year": 2022,
     "window_end_year": 2026,
@@ -492,7 +493,7 @@
         4,
         1,
         1,
-        2
+        3
       ]
     }
   },
@@ -500,15 +501,15 @@
     "window_years": 5,
     "window_start_year": 2022,
     "window_end_year": 2026,
-    "recent_papers": 15,
-    "recent_citations": 156,
-    "recent_paper_share_percent": 65.22,
-    "recent_citation_share_percent": 34.51,
-    "momentum_score": 49.86
+    "recent_papers": 16,
+    "recent_citations": 157,
+    "recent_paper_share_percent": 66.67,
+    "recent_citation_share_percent": 34.66,
+    "momentum_score": 50.66
   },
   "impact_concentration": {
-    "top3_citation_share_percent": 44.69,
-    "top5_citation_share_percent": 63.27
+    "top3_citation_share_percent": 44.59,
+    "top5_citation_share_percent": 63.36
   },
   "top_cited": [
     {
@@ -539,7 +540,7 @@
       "title": "Variable structure in the PDS 70 disc and uncertainties in radio-interferometric image restoration",
       "year": 2022,
       "publication": "Monthly Notices of the Royal Astronomical Society",
-      "citation_count": 45,
+      "citation_count": 46,
       "url": "https://doi.org/10.1093/mnras/stac1285",
       "doi": "10.1093/mnras/stac1285"
     },
@@ -601,11 +602,11 @@
         "title": "Variable structure in the PDS 70 disc and uncertainties in radio-interferometric image restoration",
         "year": 2022,
         "publication": "Monthly Notices of the Royal Astronomical Society",
-        "citations": 45,
+        "citations": 46,
         "author_position": 2,
         "leadership_factor": 1.0,
-        "c_i": 11.25,
-        "s_i": 3.5,
+        "c_i": 11.5,
+        "s_i": 3.5355,
         "url": "https://doi.org/10.1093/mnras/stac1285"
       },
       {
@@ -708,8 +709,8 @@
         "url": "https://doi.org/10.48550/arXiv.2606.28221"
       }
     ],
-    "p_sum": 20.8367,
-    "np_score": 4.6321
+    "p_sum": 20.8722,
+    "np_score": 4.6336
   },
   "chart_palette": {
     "primary": "#362cb1",

@@ -1,4 +1,4 @@
-generated_at_utc: '2026-12-16T03:44:48Z'
+generated_at_utc: '2026-12-16T18:57:13Z'
 source: NASA ADS API + Crossref
 orcid: 0000-0003-0564-8167
 query_authors:
@@ -7,13 +7,13 @@ query_authors:
 counts:
   first_author_journal: 3
   first_author_conference: 2
-  coauthored_journal: 16
+  coauthored_journal: 17
   coauthored_conference: 2
 first_author:
   journal:
-  - authors: Carcamo, Miguel, Scaife, Anna M. M., Stil, Jeroen, Taylor, Russ, West, Jennifer L., Vernstrom, Tessa
+  - authors: Cárcamo, Miguel, Scaife, Anna M. M., Stil, Jeroen, Taylor, Russ, West, Jennifer L., Vernstrom, Tessa
     authors_list:
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Scaife, Anna M. M.
     - Stil, Jeroen
     - Taylor, Russ
@@ -42,9 +42,9 @@ first_author:
     bibcode: 2026aask.bookE.204C
     author_group: first_author
     publication_bucket: journal
-  - authors: Carcamo, Miguel, Scaife, Anna M. M., Alexander, Emma L., Leahy, J. Patrick
+  - authors: Cárcamo, Miguel, Scaife, Anna M. M., Alexander, Emma L., Leahy, J. Patrick
     authors_list:
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Scaife, Anna M. M.
     - Alexander, Emma L.
     - Leahy, J. Patrick
@@ -75,9 +75,9 @@ first_author:
     bibcode: 2023MNRAS.518.1955C
     author_group: first_author
     publication_bucket: journal
-  - authors: Carcamo, Miguel, Román, Pablo E., Casassus, Simon, Moral, Victor, Rannou, Fernando R.
+  - authors: Cárcamo, Miguel, Román, Pablo E., Casassus, Simon, Moral, Victor, Rannou, Fernando R.
     authors_list:
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Román, Pablo E.
     - Casassus, Simon
     - Moral, Victor
@@ -105,10 +105,10 @@ first_author:
     author_group: first_author
     publication_bucket: journal
   conference:
-  - authors: Carcamo, Miguel, Scaife, Anna M. M., Taylor, Russ, Jarvis, Matt, Bowles, Micah, Sekhar, Srikrishna, Heino, Lennart,
+  - authors: Cárcamo, Miguel, Scaife, Anna M. M., Taylor, Russ, Jarvis, Matt, Bowles, Micah, Sekhar, Srikrishna, Heino, Lennart,
       Stil, Jeroen
     authors_list:
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Scaife, Anna M. M.
     - Taylor, Russ
     - Jarvis, Matt
@@ -141,9 +141,9 @@ first_author:
     bibcode: 2022atap.conf..202C
     author_group: first_author
     publication_bucket: conference
-  - authors: Carcamo, Miguel, Rannou, Fernando R., Román, Pablo E., Moral, Victor, Casassus, Simon
+  - authors: Cárcamo, Miguel, Rannou, Fernando R., Román, Pablo E., Moral, Victor, Casassus, Simon
     authors_list:
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Rannou, Fernando R.
     - Román, Pablo E.
     - Moral, Victor
@@ -172,14 +172,48 @@ first_author:
     publication_bucket: conference
 coauthored:
   journal:
-  - authors: Vidal, Matias, Casassus, Simon, Cepeda-Arroita, Roke, Carcamo, Miguel, Harper, Stuart E., Hoang, Thiem, Rubiño-Martín,
+  - authors: Miley, James M., de la Villarmois, Elizabeth Artur, Cárcamo, Miguel, Pérez, Sebastian, Sierra, Anibal, Ilee,
+      John, Vioque, Miguel
+    authors_list:
+    - Miley, James M.
+    - de la Villarmois, Elizabeth Artur
+    - Cárcamo, Miguel
+    - Pérez, Sebastian
+    - Sierra, Anibal
+    - Ilee, John
+    - Vioque, Miguel
+    affiliations_list:
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    - '-'
+    title: Probing pebbles with the first ALMA Band 1 image of the HD 163296 protoplanetary disc
+    publication: arXiv e-prints
+    year: 2026
+    date_label: '2026'
+    volume: ''
+    issue: ''
+    pages: arXiv:2612.21925
+    doi: ''
+    url: https://ui.adsabs.harvard.edu/abs/2026arXiv261221925M
+    citation_count: 0
+    author_position: 3
+    publication_type: journal
+    is_open_access: true
+    bibcode: 2026arXiv261221925M
+    author_group: coauthored
+    publication_bucket: journal
+  - authors: Vidal, Matias, Casassus, Simon, Cepeda-Arroita, Roke, Cárcamo, Miguel, Harper, Stuart E., Hoang, Thiem, Rubiño-Martín,
       J. A., Cleary, K. A., Dickinson, Clive, Génova-Santos, Ricardo T., Hoerning, Gabriel A., Irfan, Melis O., Lazarian,
       A., Liu, Hauyu Baobab, Eric, Murphy J., Peel, M. W., Ysard, Nathalie, Zhang, Zheng
     authors_list:
     - Vidal, Matias
     - Casassus, Simon
     - Cepeda-Arroita, Roke
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Harper, Stuart E.
     - Hoang, Thiem
     - Rubiño-Martín, J. A.
@@ -229,11 +263,11 @@ coauthored:
     bibcode: 2026aask.bookE..58V
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Carcamo, Miguel, Domínguez-Jamett, Oriana, Aoyama, Yuhiko, Marleau, Gabriel-Dominique, Chrenko,
+  - authors: Casassus, Simon, Cárcamo, Miguel, Domínguez-Jamett, Oriana, Aoyama, Yuhiko, Marleau, Gabriel-Dominique, Chrenko,
       Onďrej, Baobab Liu, Hauyu, Ercolano, Barbara
     authors_list:
     - Casassus, Simon
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Domínguez-Jamett, Oriana
     - Aoyama, Yuhiko
     - Marleau, Gabriel-Dominique
@@ -269,11 +303,11 @@ coauthored:
     bibcode: 2026A&A...710L..10C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Vidal, Matias, Carcamo, Miguel, Verstraete, L., Ysard, Nathalie, Habart, E.
+  - authors: Casassus, Simon, Vidal, Matias, Cárcamo, Miguel, Verstraete, L., Ysard, Nathalie, Habart, E.
     authors_list:
     - Casassus, Simon
     - Vidal, Matias
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Verstraete, L.
     - Ysard, Nathalie
     - Habart, E.
@@ -305,14 +339,14 @@ coauthored:
     bibcode: 2026A&A...707A.255C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Domínguez-Jamett, Oriana, Casassus, Simon, Baobab Liu, Hauyu, Aoyama, Yuhiko, Carcamo, Miguel, Weber, Philipp,
+  - authors: Domínguez-Jamett, Oriana, Casassus, Simon, Baobab Liu, Hauyu, Aoyama, Yuhiko, Cárcamo, Miguel, Weber, Philipp,
       Chrenko, Onďrej, Marleau, Gabriel-Dominique, Ercolano, Barbara, Szulágyi, Judit
     authors_list:
     - Domínguez-Jamett, Oriana
     - Casassus, Simon
     - Baobab Liu, Hauyu
     - Aoyama, Yuhiko
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Weber, Philipp
     - Chrenko, Onďrej
     - Marleau, Gabriel-Dominique
@@ -355,18 +389,18 @@ coauthored:
     bibcode: 2025A&A...702A..18D
     author_group: coauthored
     publication_bucket: journal
-  - authors: Weber, Philipp, Perez, Sebastian, Zurlo, Alice, Miley, James, Hales, Antonio, Cieza, Lucas A., Principe, David,
-      Carcamo, Miguel, Garufi, Antonio, Kóspál, Ágnes, Takami, Michihiro, Kastner, Joel, Zhu, Zhaohuan, Williams, Jonathan
+  - authors: Weber, Philipp, Pérez, Sebastian, Zurlo, Alice, Miley, James M., Hales, Antonio, Cieza, Lucas A., Principe, David,
+      Cárcamo, Miguel, Garufi, Antonio, Kóspál, Ágnes, Takami, Michihiro, Kastner, Joel, Zhu, Zhaohuan, Williams, Jonathan
       P.
     authors_list:
     - Weber, Philipp
-    - Perez, Sebastian
+    - Pérez, Sebastian
     - Zurlo, Alice
-    - Miley, James
+    - Miley, James M.
     - Hales, Antonio
     - Cieza, Lucas A.
     - Principe, David
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Garufi, Antonio
     - Kóspál, Ágnes
     - Takami, Michihiro
@@ -419,14 +453,14 @@ coauthored:
     bibcode: 2023ApJ...952L..17W
     author_group: coauthored
     publication_bucket: journal
-  - authors: Arce-Tord, Carla, Casassus, Simon, Dent, William R. F., Perez, Sebastian, Carcamo, Miguel, Weber, Philipp, Engler,
+  - authors: Arce-Tord, Carla, Casassus, Simon, Dent, William R. F., Pérez, Sebastian, Cárcamo, Miguel, Weber, Philipp, Engler,
       Natalia, Cieza, Lucas A., Hales, Antonio, Zurlo, Alice, Marino, Sebastian
     authors_list:
     - Arce-Tord, Carla
     - Casassus, Simon
     - Dent, William R. F.
-    - Perez, Sebastian
-    - Carcamo, Miguel
+    - Pérez, Sebastian
+    - Cárcamo, Miguel
     - Weber, Philipp
     - Engler, Natalia
     - Cieza, Lucas A.
@@ -475,12 +509,12 @@ coauthored:
     bibcode: 2023MNRAS.526.2077A
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Cieza, Lucas A., Carcamo, Miguel, Ribas, Álvaro, Christiaens, Valentin, Rodríguez-Jiménez, Abigali,
+  - authors: Casassus, Simon, Cieza, Lucas A., Cárcamo, Miguel, Ribas, Álvaro, Christiaens, Valentin, Rodríguez-Jiménez, Abigali,
       Arce-Tord, Carla, Bhowmik, Trisha, Chavan, Prachi, González-Ruilova, Camilo, Martínez-Brunner, Rafael
     authors_list:
     - Casassus, Simon
     - Cieza, Lucas A.
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Ribas, Álvaro
     - Christiaens, Valentin
     - Rodríguez-Jiménez, Abigali
@@ -531,10 +565,10 @@ coauthored:
     bibcode: 2023MNRAS.526.1545C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Carcamo, Miguel
+  - authors: Casassus, Simon, Cárcamo, Miguel
     authors_list:
     - Casassus, Simon
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     affiliations_list:
     - Departamento de Astronomía, Universidad de Chile, Casilla 36-D, Santiago, Chile; Facultad de Ingeniería y Ciencias,
       Universidad Adolfo Ibáñez, Av. Diagonal las Torres 2640, Peñalolén, Santiago, Chile; Data Observatory Foundation, Santiago,
@@ -552,17 +586,17 @@ coauthored:
     pages: '5790'
     doi: 10.1093/mnras/stac1285
     url: https://doi.org/10.1093/mnras/stac1285
-    citation_count: 45
+    citation_count: 46
     author_position: 2
     publication_type: journal
     is_open_access: true
     bibcode: 2022MNRAS.513.5790C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Carcamo, Miguel, Hales, Antonio, Weber, Philipp, Dent, Bill
+  - authors: Casassus, Simon, Cárcamo, Miguel, Hales, Antonio, Weber, Philipp, Dent, Bill
     authors_list:
     - Casassus, Simon
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Hales, Antonio
     - Weber, Philipp
     - Dent, Bill
@@ -597,15 +631,15 @@ coauthored:
     bibcode: 2022ApJ...933L...4C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Martínez-Brunner, Rafael, Casassus, Simon, Perez, Sebastian, Hales, Antonio, Weber, Philipp, Carcamo, Miguel,
+  - authors: Martínez-Brunner, Rafael, Casassus, Simon, Pérez, Sebastian, Hales, Antonio, Weber, Philipp, Cárcamo, Miguel,
       Arce-Tord, Carla, Cieza, Lucas A., Garufi, Antonio, Marino, Sebastian, Zurlo, Alice
     authors_list:
     - Martínez-Brunner, Rafael
     - Casassus, Simon
-    - Perez, Sebastian
+    - Pérez, Sebastian
     - Hales, Antonio
     - Weber, Philipp
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Arce-Tord, Carla
     - Cieza, Lucas A.
     - Garufi, Antonio
@@ -649,12 +683,12 @@ coauthored:
     bibcode: 2022MNRAS.510.1248M
     author_group: coauthored
     publication_bucket: journal
-  - authors: Ndiritu, S. W., Scaife, Anna M. M., Tabb, D. L., Carcamo, Miguel, Hanson, J.
+  - authors: Ndiritu, S. W., Scaife, Anna M. M., Tabb, D. L., Cárcamo, Miguel, Hanson, J.
     authors_list:
     - Ndiritu, S. W.
     - Scaife, Anna M. M.
     - Tabb, D. L.
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Hanson, J.
     affiliations_list:
     - Max Planck Institute for Astrophysics, Karl-Schwarzschildstraße 1, D-85748 Garching, Germany; Jodrell Bank Centre for
@@ -685,15 +719,15 @@ coauthored:
     bibcode: 2021MNRAS.502.5839N
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Christiaens, Valentin, Carcamo, Miguel, Perez, Sebastian, Weber, Philipp, Ercolano, Barbara,
+  - authors: Casassus, Simon, Christiaens, Valentin, Cárcamo, Miguel, Pérez, Sebastian, Weber, Philipp, Ercolano, Barbara,
       van der Marel, Nienke, Pinte, Christophe, Dong, Ruobing, Baruteau, Clément, Cieza, Lucas A., van Dishoeck, Ewine F.,
       Jordan, Andrés, Price, Daniel J., Absil, Olivier, Arce-Tord, Carla, Faramaz, Virginie, Flores, Christian, Reggiani,
       Maddalena
     authors_list:
     - Casassus, Simon
     - Christiaens, Valentin
-    - Carcamo, Miguel
-    - Perez, Sebastian
+    - Cárcamo, Miguel
+    - Pérez, Sebastian
     - Weber, Philipp
     - Ercolano, Barbara
     - van der Marel, Nienke
@@ -753,13 +787,13 @@ coauthored:
     bibcode: 2021MNRAS.507.3789C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Arce-Tord, Carla, Vidal, Matias, Casassus, Simon, Carcamo, Miguel, Dickinson, Clive, Hensley, Brandon S., Génova-Santos,
+  - authors: Arce-Tord, Carla, Vidal, Matias, Casassus, Simon, Cárcamo, Miguel, Dickinson, Clive, Hensley, Brandon S., Génova-Santos,
       Ricardo T., Bond, J. Richard, Jones, Michael E., Readhead, Anthony C. S., Taylor, Angela C., Zensus, J. Anton
     authors_list:
     - Arce-Tord, Carla
     - Vidal, Matias
     - Casassus, Simon
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Dickinson, Clive
     - Hensley, Brandon S.
     - Génova-Santos, Ricardo T.
@@ -802,8 +836,8 @@ coauthored:
     bibcode: 2020MNRAS.495.3482A
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Marino, Sebastian, Lyra, Wladimir, Baruteau, Clément, Vidal, Matias, Wootten, Alwyn, Perez,
-      Sebastian, Alarcon, Felipe, Barraza, Marcelo, Carcamo, Miguel, Dong, Ruobing, Sierra, Anibal, Zhu, Zhaohuan, Ricci,
+  - authors: Casassus, Simon, Marino, Sebastian, Lyra, Wladimir, Baruteau, Clément, Vidal, Matias, Wootten, Alwyn, Pérez,
+      Sebastian, Alarcon, Felipe, Barraza, Marcelo, Cárcamo, Miguel, Dong, Ruobing, Sierra, Anibal, Zhu, Zhaohuan, Ricci,
       Luca, Christiaens, Valentin, Cieza, Lucas A.
     authors_list:
     - Casassus, Simon
@@ -812,10 +846,10 @@ coauthored:
     - Baruteau, Clément
     - Vidal, Matias
     - Wootten, Alwyn
-    - Perez, Sebastian
+    - Pérez, Sebastian
     - Alarcon, Felipe
     - Barraza, Marcelo
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Dong, Ruobing
     - Sierra, Anibal
     - Zhu, Zhaohuan
@@ -858,15 +892,15 @@ coauthored:
     bibcode: 2019MNRAS.483.3278C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Casassus, Simon, Avenhaus, Henning, Perez, Sebastian, Navarro, Víctor, Carcamo, Miguel, Marino, Sebastian, Cieza,
+  - authors: Casassus, Simon, Avenhaus, Henning, Pérez, Sebastian, Navarro, Víctor, Cárcamo, Miguel, Marino, Sebastian, Cieza,
       Lucas A., Quanz, Sascha P., Alarcon, Felipe, Zurlo, Alice, Osses, Axel, Rannou, Fernando R., Román, Pablo E., Barraza,
       Marcelo
     authors_list:
     - Casassus, Simon
     - Avenhaus, Henning
-    - Perez, Sebastian
+    - Pérez, Sebastian
     - Navarro, Víctor
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Marino, Sebastian
     - Cieza, Lucas A.
     - Quanz, Sascha P.
@@ -917,16 +951,16 @@ coauthored:
     bibcode: 2018MNRAS.477.5104C
     author_group: coauthored
     publication_bucket: journal
-  - authors: Cieza, Lucas A., Casassus, Simon, Perez, Sebastian, Hales, Antonio, Carcamo, Miguel, Ansdell, Megan, Avenhaus,
+  - authors: Cieza, Lucas A., Casassus, Simon, Pérez, Sebastian, Hales, Antonio, Cárcamo, Miguel, Ansdell, Megan, Avenhaus,
       Henning, Bayo, Amelia, Bertrang, Gesa H.-M., Cánovas, Hector, Christiaens, Valentin, Dent, William R. F., Ferrero, Gabriel,
       Gamen, Roberto, Olofsson, Johan, Orcajo, Santiago, Osses, Axel, Peña-Ramirez, Karla, Principe, David, Ruíz-Rodríguez,
       Dary, Schreiber, Matthias R., van der Plas, Gerrit, Williams, Jonathan P., Zurlo, Alice
     authors_list:
     - Cieza, Lucas A.
     - Casassus, Simon
-    - Perez, Sebastian
+    - Pérez, Sebastian
     - Hales, Antonio
-    - Carcamo, Miguel
+    - Cárcamo, Miguel
     - Ansdell, Megan
     - Avenhaus, Henning
     - Bayo, Amelia
@@ -1005,12 +1039,12 @@ coauthored:
     author_group: coauthored
     publication_bucket: journal
   conference:
-  - authors: Rannou, Fernando R., Guzman, Damian, Carcamo, Miguel, Perez, Sebastian
+  - authors: Rannou, Fernando R., Guzman, Damian, Cárcamo, Miguel, Pérez, Sebastian
     authors_list:
     - Rannou, Fernando R.
     - Guzman, Damian
-    - Carcamo, Miguel
-    - Perez, Sebastian
+    - Cárcamo, Miguel
+    - Pérez, Sebastian
     affiliations_list:
     - Universidad de Santiago de Chile,Departamento Ingeniería Informática
     - Universidad de Santiago de Chile,Departamento Ingeniería Informática
@@ -1032,13 +1066,13 @@ coauthored:
     bibcode: 2024atra.conf..151R
     author_group: coauthored
     publication_bucket: conference
-  - authors: Rickmers Blamey, Belén, Rannou, Fernando R., Weber, Philipp, Carcamo, Miguel, Perez, Sebastian
+  - authors: Rickmers Blamey, Belén, Rannou, Fernando R., Weber, Philipp, Cárcamo, Miguel, Pérez, Sebastian
     authors_list:
     - Rickmers Blamey, Belén
     - Rannou, Fernando R.
     - Weber, Philipp
-    - Carcamo, Miguel
-    - Perez, Sebastian
+    - Cárcamo, Miguel
+    - Pérez, Sebastian
     affiliations_list:
     - Universidad de Santiago de Chile, Chile
     - Universidad de Santiago de Chile, Chile
