@@ -1,4 +1,4 @@
-fetched_at_utc: '2026-12-16T18:57:16Z'
+fetched_at_utc: '2026-12-17T15:05:52Z'
 projects:
   pyralysis:
     stars: 4
@@ -15,7 +15,7 @@ projects:
   wenuray:
     stars: 8
     forks: 1
-    open_issues: 29
+    open_issues: 33
   ocarina:
     stars: 2
     forks: 0
