@@ -1,4 +1,4 @@
-generated_at_utc: '2026-12-20T14:34:34Z'
+generated_at_utc: '2026-12-21T17:55:39Z'
 source: NASA ADS API + Crossref
 orcid: 0000-0003-0564-8167
 query_authors:
@@ -264,7 +264,7 @@ coauthored:
     author_group: coauthored
     publication_bucket: journal
   - authors: Casassus, Simon, Cárcamo, Miguel, Domínguez-Jamett, Oriana, Aoyama, Yuhiko, Marleau, Gabriel-Dominique, Chrenko,
-      Onďrej, Baobab Liu, Hauyu, Ercolano, Barbara
+      Onďrej, Liu, Hauyu Baobab, Ercolano, Barbara
     authors_list:
     - Casassus, Simon
     - Cárcamo, Miguel
@@ -272,7 +272,7 @@ coauthored:
     - Aoyama, Yuhiko
     - Marleau, Gabriel-Dominique
     - Chrenko, Onďrej
-    - Baobab Liu, Hauyu
+    - Liu, Hauyu Baobab
     - Ercolano, Barbara
     affiliations_list:
     - Departamento de Astronomía, Universidad de Chile, Santiago, Chile; Data Observatory Foundation, Eliodoro Yáñez 2990,
